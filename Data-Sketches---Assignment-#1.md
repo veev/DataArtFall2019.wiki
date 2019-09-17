@@ -26,4 +26,4 @@ Ching-Hsi (Sid) Chou | documentation
 
 Maya Pruitt | [documentation](https://www.mayapruitt.com/itpblogs/2019/9/10/data-art-week-one-visualizing-hemlock-tree-data)
 
-Emily Lin | documentation
+Emily Lin | [documentation](https://emilylinprocess.blog/2019/09/17/data-art-wk-1-tree-rings/)
