@@ -20,7 +20,7 @@ Shiyu Chen | [documentation](https://medium.com/@sc7278/saudade-5b80d67d8a)
 
 Verónica Alfaro | [documentation](https://www.veronica-alfaro.com/blog/2019/9/23/data-selfie-being-a-morning-person)
 
-Shu-Ju Lin | documentation
+Shu-Ju Lin | [collection](http://blog.shujuuu.com/data-self-collecting-materials/) | [visualization](http://blog.shujuuu.com/data-portrait-visualization/)
 
 Ching-Hsi (Sid) Chou | documentation
 
