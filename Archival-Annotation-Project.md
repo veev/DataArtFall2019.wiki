@@ -15,6 +15,8 @@ Emily Lin | [documentation](emilylinprocess.blog/2019/10/22/data-art-wk-5-7-text
 
 [Eva Philips](https://www.evaphilips.com/data-art/2019/10/11/week-5-6-amp-7-exploring-political-messaging)
 
+[Winnie Yoe](https://www.winnieyoe.com/dataart/assign-3)
+
 [Veronica Alfaro](https://www.veronica-alfaro.com/blog/2019/10/21/proteomic-data-visualization)
 
 
