@@ -4,4 +4,4 @@ Emily Lin - [Documentation](https://emilylinprocess.blog/2019/12/10/data-art-wk-
 
 Cara Neel - [Documentation](https://www.caraneel.com/itp/2019/12/9/data-art-final-unquantifiable)
 
-Veronica Alfaro - Documentation(https://www.veronica-alfaro.com/blog/2019/12/11/data-art-final-project-unquantifiable)
+Veronica Alfaro - [Documentation](https://www.veronica-alfaro.com/blog/2019/12/11/data-art-final-project-unquantifiable)
