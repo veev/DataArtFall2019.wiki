@@ -5,3 +5,7 @@ Emily Lin - [Documentation](https://emilylinprocess.blog/2019/12/10/data-art-wk-
 Cara Neel - [Documentation](https://www.caraneel.com/itp/2019/12/9/data-art-final-unquantifiable)
 
 Veronica Alfaro - [Documentation](https://www.veronica-alfaro.com/blog/2019/12/11/data-art-final-project-unquantifiable)
+
+Xiaotong Ma + Fenfen Chen - [Documentation](https://docs.google.com/presentation/d/1izLtAkyYXk29XrtOs_8o4LVQTDP_t1kxlwbVY_j79VQ/edit#slide=id.g5522eb7919_1_134)
+
+Maya Pruitt - [Documentation](https://www.mayapruitt.com/itpblogs/2019/12/10/data-art-final-critiquing-data-culture)
