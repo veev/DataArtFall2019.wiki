@@ -9,3 +9,5 @@ Veronica Alfaro - [Documentation](https://www.veronica-alfaro.com/blog/2019/12/1
 Xiaotong Ma + Fenfen Chen - [Documentation](https://docs.google.com/presentation/d/1izLtAkyYXk29XrtOs_8o4LVQTDP_t1kxlwbVY_j79VQ/edit#slide=id.g5522eb7919_1_134)
 
 Maya Pruitt - [Documentation](https://www.mayapruitt.com/itpblogs/2019/12/10/data-art-final-critiquing-data-culture)
+
+Mark Lam - [Documentation](https://github.com/Emceelamb/DataArtFall2019/tree/master/shuju-analaysis)
