@@ -11,3 +11,5 @@ Xiaotong Ma + Fenfen Chen - [Documentation](https://docs.google.com/presentation
 Maya Pruitt - [Documentation](https://www.mayapruitt.com/itpblogs/2019/12/10/data-art-final-critiquing-data-culture)
 
 Mark Lam - [Documentation](https://github.com/Emceelamb/DataArtFall2019/tree/master/shuju-analaysis)
+
+Rui An - [Documentation](https://wp.nyu.edu/ra2901/2019/12/13/one-child/)
