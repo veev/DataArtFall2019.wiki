@@ -13,3 +13,7 @@ Maya Pruitt - [Documentation](https://www.mayapruitt.com/itpblogs/2019/12/10/dat
 Mark Lam - [Documentation](https://github.com/Emceelamb/DataArtFall2019/tree/master/shuju-analaysis)
 
 Rui An - [Documentation](https://wp.nyu.edu/ra2901/2019/12/13/one-child/)
+
+Winnie Yoe - [Documentation](https://www.winnieyoe.com/dataart/assign-5)
+
+Shu-ju Lin and Sid Chou - [Documentation](http://blog.shujuuu.com/nytimes-and-me/)
